@@ -38,7 +38,7 @@ const Navigation = () => {
       <nav
         className={`fixed top-0 left-0 right-0 z-50 transition-all duration-500 ${
           isScrolled
-            ? 'bg-white/95 backdrop-blur-md shadow-lg py-2 sm:py-3'
+            ? 'bg-background/95 backdrop-blur-md shadow-lg py-2 sm:py-3'
             : 'bg-transparent py-3 sm:py-5'
         }`}
       >
@@ -47,12 +47,12 @@ const Navigation = () => {
             {/* Logo */}
             <a href="#" className="flex items-center gap-1.5 sm:gap-2">
               <div className={`p-1.5 sm:p-2 rounded-full transition-colors duration-300 ${
-                isScrolled ? 'bg-green-primary' : 'bg-white/20'
+                isScrolled ? 'bg-primary' : 'bg-white/20'
               }`}>
-                <Utensils className={`w-4 h-4 sm:w-5 sm:h-5 ${isScrolled ? 'text-white' : 'text-white'}`} />
+                <Utensils className={`w-4 h-4 sm:w-5 sm:h-5 ${isScrolled ? 'text-primary-foreground' : 'text-white'}`} />
               </div>
               <span className={`font-display text-base sm:text-xl transition-colors duration-300 ${
-                isScrolled ? 'text-green-dark' : 'text-white'
+                isScrolled ? 'text-foreground' : 'text-white'
               }`}>
                 Ay! la Gladis
               </span>
@@ -66,7 +66,7 @@ const Navigation = () => {
                   href={link.href}
                   className={`px-3 py-2 rounded-full text-sm font-semibold transition-all duration-300 ${
                     isScrolled
-                      ? 'text-green-dark hover:bg-green-100 dark:text-green-300 dark:hover:bg-green-900/20'
+                      ? 'text-foreground hover:bg-accent'
                       : 'text-white hover:bg-white/20'
                   }`}
                 >
@@ -77,8 +77,8 @@ const Navigation = () => {
                 href="#contacto"
                 className={`ml-1 px-4 py-2 rounded-full text-sm font-semibold transition-all duration-300 ${
                   isScrolled
-                    ? 'bg-green-primary text-white hover:bg-green-dark'
-                    : 'bg-white text-green-dark hover:bg-yellow-brand'
+                    ? 'bg-primary text-primary-foreground hover:bg-primary/90'
+                    : 'bg-white text-primary hover:bg-yellow-brand hover:text-foreground'
                 }`}
               >
                 {t('nav.order')}
@@ -96,7 +96,7 @@ const Navigation = () => {
               <button
                 onClick={() => setIsMobileMenuOpen(!isMobileMenuOpen)}
                 className={`p-2 rounded-full transition-colors duration-300 ${
-                  isScrolled ? 'bg-green-100 text-green-dark dark:bg-green-900/50 dark:text-green-300' : 'bg-white/20 text-white'
+                  isScrolled ? 'bg-accent text-foreground' : 'bg-white/20 text-white'
                 }`}
                 aria-label={isMobileMenuOpen ? 'Cerrar menú' : 'Abrir menú'}
               >
@@ -140,7 +140,7 @@ const Navigation = () => {
               <a
                 href="#contacto"
                 onClick={handleLinkClick}
-                className="mt-3 sm:mt-4 px-4 py-3 rounded-xl bg-green-primary text-white font-semibold text-center hover:bg-green-dark transition-colors duration-300 text-sm sm:text-base"
+                className="mt-3 sm:mt-4 px-4 py-3 rounded-xl bg-primary text-primary-foreground font-semibold text-center hover:bg-primary/90 transition-colors duration-300 text-sm sm:text-base"
               >
                 {t('nav.order')}
               </a>

@@ -96,10 +96,10 @@ const Hero = () => {
   return (
     <section
       ref={heroRef}
-      className="relative min-h-screen w-full overflow-hidden bg-gradient-to-b from-green-500 to-green-600"
+      className="relative min-h-screen w-full overflow-hidden bg-gradient-to-b from-primary via-primary to-green-700 dark:from-primary dark:via-primary dark:to-green-900"
     >
       {/* Background Pattern */}
-      <div className="absolute inset-0 opacity-20">
+      <div className="absolute inset-0 opacity-20 dark:opacity-10">
         <img
           src="/assets/asset_1.png"
           alt=""
@@ -112,7 +112,8 @@ const Hero = () => {
         <svg viewBox="0 0 100 100" className="w-full h-full">
           <path
             d="M50 10 Q30 30 20 50 Q30 70 50 90 Q70 70 80 50 Q70 30 50 10"
-            fill="#1B5E20"
+            fill="currentColor"
+            className="text-green-900 dark:text-green-300"
           />
         </svg>
       </div>
@@ -120,7 +121,8 @@ const Hero = () => {
         <svg viewBox="0 0 100 100" className="w-full h-full">
           <path
             d="M50 10 Q25 35 15 60 Q35 55 50 90 Q65 55 85 60 Q75 35 50 10"
-            fill="#1B5E20"
+            fill="currentColor"
+            className="text-green-900 dark:text-green-300"
           />
         </svg>
       </div>
@@ -131,14 +133,14 @@ const Hero = () => {
         <h1
           ref={titleRef}
           className="font-display text-4xl xs:text-5xl sm:text-6xl md:text-7xl lg:text-8xl xl:text-9xl text-white text-stroke text-shadow-lg tracking-wider text-center"
-          style={{ WebkitTextStroke: '2px #1B5E20' }}
+          style={{ WebkitTextStroke: '2px hsl(var(--green-dark))' }}
         >
           ANTOJITOS
         </h1>
 
         <h2
           ref={subtitleRef}
-          className="font-display text-2xl xs:text-3xl sm:text-4xl md:text-5xl lg:text-6xl xl:text-7xl text-yellow-brand text-shadow-md mt-1 sm:mt-2 italic"
+          className="font-display text-2xl xs:text-3xl sm:text-4xl md:text-5xl lg:text-6xl xl:text-7xl text-yellow-brand dark:text-yellow-400 text-shadow-md mt-1 sm:mt-2 italic"
           style={{ textShadow: '3px 3px 6px rgba(0,0,0,0.5)' }}
         >
           Ay! la Gladis
@@ -147,7 +149,7 @@ const Hero = () => {
         {/* Banner */}
         <div
           ref={bannerRef}
-          className="mt-4 sm:mt-6 bg-red-brand px-4 sm:px-6 md:px-8 py-2 sm:py-3 rounded-full shadow-lg animate-pulse-scale origin-center"
+          className="mt-4 sm:mt-6 bg-red-accent px-4 sm:px-6 md:px-8 py-2 sm:py-3 rounded-full shadow-lg animate-pulse-scale origin-center"
         >
           <span className="font-display text-lg sm:text-xl md:text-2xl lg:text-3xl xl:text-4xl text-white tracking-widest">
             SABOR SELVÁTICO

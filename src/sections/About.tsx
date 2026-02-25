@@ -106,7 +106,7 @@ const About = () => {
     <section
       ref={sectionRef}
       id="nosotros"
-      className="relative w-full py-12 sm:py-16 md:py-20 bg-green-50"
+      className="relative w-full py-12 sm:py-16 md:py-20 bg-muted/50"
     >
       <div className="max-w-7xl mx-auto px-3 sm:px-4 lg:px-8">
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 sm:gap-10 lg:gap-12 items-center">
@@ -141,19 +141,19 @@ const About = () => {
 
             <p
               ref={textRef}
-              className="text-base sm:text-lg text-gray-700 leading-relaxed opacity-0 text-center lg:text-left"
+              className="text-base sm:text-lg text-foreground leading-relaxed opacity-0 text-center lg:text-left"
             >
-              Somos una <span className="font-semibold text-green-primary">familia tarapotina</span> que 
+              Somos una <span className="font-semibold text-primary">familia tarapotina</span> que 
               desde hace años comparte el auténtico sabor de la selva peruana. En nuestra cocina 
               preparamos cada plato con los ingredientes que la tierra de Tarapoto nos regala.
             </p>
 
-            <p className="text-base sm:text-lg text-gray-700 leading-relaxed text-center lg:text-left">
+            <p className="text-base sm:text-lg text-foreground leading-relaxed text-center lg:text-left">
               No tenemos local físico, trabajamos desde nuestro hogar y llevamos la comida directamente 
               a tu puerta. Todo es por encargo, con el toque casero que solo una familia puede darle.
             </p>
 
-            <p className="text-lg sm:text-xl font-display text-green-primary italic text-center lg:text-left">
+            <p className="text-lg sm:text-xl font-display text-primary italic text-center lg:text-left">
               "El sabor de la selva, hecho con amor de familia"
             </p>
 
@@ -162,13 +162,13 @@ const About = () => {
               {features.map((feature, index) => (
                 <div
                   key={index}
-                  className="flex flex-col items-center text-center p-3 sm:p-4 bg-white rounded-xl shadow-card hover:shadow-card-hover transition-shadow duration-300"
+                  className="flex flex-col items-center text-center p-3 sm:p-4 bg-card rounded-xl shadow-card hover:shadow-card-hover transition-shadow duration-300"
                 >
                   <feature.icon className="w-8 h-8 sm:w-10 sm:h-10 text-red-brand mb-2 sm:mb-3" />
-                  <h3 className="font-display text-base sm:text-lg text-green-dark mb-1">
+                  <h3 className="font-display text-base sm:text-lg text-green-dark dark:text-green-300 mb-1">
                     {feature.title}
                   </h3>
-                  <p className="text-xs sm:text-sm text-gray-600">{feature.description}</p>
+                  <p className="text-xs sm:text-sm text-muted-foreground">{feature.description}</p>
                 </div>
               ))}
             </div>
