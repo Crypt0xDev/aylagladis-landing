@@ -1,8 +1,34 @@
+
 {
   "name": "ay-la-gladis",
   "private": true,
   "version": "1.0.0",
-  "description": "Landing page para Antojitos Ay! la Gladis - Restaurante de comida peruana",
+  "description": "Landing page moderna para Antojitos Ay! la Gladis - Restaurante de comida tradicional de la selva peruana en Tarapoto",
+  "author": {
+    "name": "Ay! la Gladis",
+    "email": "contacto@aylagladis.com"
+  },
+  "license": "MIT",
+  "keywords": [
+    "landing-page",
+    "restaurant",
+    "peruvian-food",
+    "react",
+    "vite",
+    "typescript",
+    "tailwindcss",
+    "gsap",
+    "shadcn-ui"
+  ],
+  "homepage": "https://github.com/Crypt0xDev/aylagladis-landing",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Crypt0xDev/aylagladis-landing.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Crypt0xDev/aylagladis-landing/issues",
+    "email": "contacto@aylagladis.com"
+  },
   "type": "module",
   "scripts": {
     "dev": "vite",
