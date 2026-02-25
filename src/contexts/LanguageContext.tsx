@@ -1,3 +1,4 @@
+/* eslint-disable react-refresh/only-export-components */
 import { createContext, useContext, useEffect, useState } from 'react';
 import type { ReactNode } from 'react';
 import type { Language } from '@/types';
@@ -6,7 +7,7 @@ import { translations } from '@/constants/translations';
 interface LanguageContextType {
   language: Language;
   setLanguage: (lang: Language) => void;
-  t: (key: string) => any;
+  t: (key: string) => string;
 }
 
 const LanguageContext = createContext<LanguageContextType | undefined>(undefined);
@@ -39,12 +40,15 @@ export const LanguageProvider = ({ children }: LanguageProviderProps) => {
   };
 
   // Helper function to get nested translation
-  const getNestedTranslation = (obj: any, path: string): any => {
-    return path.split('.').reduce((current, key) => current?.[key], obj);
+  const getNestedTranslation = (obj: Record<string, unknown>, path: string): string => {
+    const result = path.split('.').reduce((current: unknown, key: string) => {
+      return (current as Record<string, unknown>)?.[key];
+    }, obj);
+    return (result as string) || path;
   };
 
-  const t = (key: string): any => {
-    return getNestedTranslation(translations[language], key) || key;
+  const t = (key: string): string => {
+    return getNestedTranslation(translations[language] as Record<string, unknown>, key);
   };
 
   return (
