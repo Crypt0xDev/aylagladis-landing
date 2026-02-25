@@ -1,0 +1,236 @@
+@import url('https://fonts.googleapis.com/css2?family=Chelsea+Market&family=Open+Sans:wght@400;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 88 50% 95%;
+    --foreground: 122 80% 15%;
+    --card: 0 0% 100%;
+    --card-foreground: 122 80% 15%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 122 80% 15%;
+    --primary: 122 60% 33%;
+    --primary-foreground: 0 0% 100%;
+    --secondary: 52 100% 50%;
+    --secondary-foreground: 122 80% 15%;
+    --muted: 88 30% 90%;
+    --muted-foreground: 122 40% 30%;
+    --accent: 122 20% 92%;
+    --accent-foreground: 122 80% 15%;
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 0 0% 98%;
+    --border: 122 30% 80%;
+    --input: 122 30% 80%;
+    --ring: 122 60% 33%;
+    --radius: 0.625rem;
+    
+    --green-primary: #2E7D32;
+    --yellow-secondary: #FFD600;
+    --yellow-brand: #FFD600;
+    --red-accent: #D32F2F;
+    --bg-light: #F1F8E9;
+    --text-dark: #1B5E20;
+    --green-dark: #1B5E20;
+  }
+
+  .dark {
+    --background: 122 40% 10%;
+    --foreground: 88 30% 90%;
+    --card: 122 35% 12%;
+    --card-foreground: 88 30% 90%;
+    --popover: 122 35% 12%;
+    --popover-foreground: 88 30% 90%;
+    --primary: 122 50% 45%;
+    --primary-foreground: 0 0% 100%;
+    --secondary: 52 100% 50%;
+    --secondary-foreground: 122 80% 15%;
+    --muted: 122 30% 20%;
+    --muted-foreground: 88 20% 70%;
+    --accent: 122 30% 18%;
+    --accent-foreground: 88 30% 90%;
+    --destructive: 0 62.8% 30.6%;
+    --destructive-foreground: 0 0% 98%;
+    --border: 122 30% 25%;
+    --input: 122 30% 25%;
+    --ring: 122 50% 45%;
+    
+    --green-primary: #43A047;
+    --yellow-secondary: #FFD600;
+    --yellow-brand: #FFD600;
+    --red-accent: #EF5350;
+    --bg-light: #1B5E20;
+    --text-dark: #A5D6A7;
+    --green-dark: #A5D6A7;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  html {
+    scroll-behavior: smooth;
+    -webkit-text-size-adjust: 100%;
+    -webkit-tap-highlight-color: transparent;
+  }
+  body {
+    @apply bg-background text-foreground font-sans;
+    font-family: 'Open Sans', sans-serif;
+    min-height: 100vh;
+    overflow-x: hidden;
+  }
+  h1, h2, h3, h4, h5, h6 {
+    font-family: 'Chelsea Market', cursive;
+    line-height: 1.2;
+  }
+}
+
+@layer utilities {
+  .font-display {
+    font-family: 'Chelsea Market', cursive;
+  }
+  .font-body {
+    font-family: 'Open Sans', sans-serif;
+  }
+  .text-shadow-lg {
+    text-shadow: 4px 4px 8px rgba(0,0,0,0.5);
+  }
+  .text-shadow-md {
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.4);
+  }
+  .text-stroke {
+    -webkit-text-stroke: 3px #1B5E20;
+    text-stroke: 3px #1B5E20;
+  }
+  .text-stroke-white {
+    -webkit-text-stroke: 2px white;
+    text-stroke: 2px white;
+  }
+}
+
+/* Custom animations */
+@keyframes float {
+  0%, 100% { transform: translateY(0px); }
+  50% { transform: translateY(-15px); }
+}
+
+@keyframes float-delayed {
+  0%, 100% { transform: translateY(0px); }
+  50% { transform: translateY(-10px); }
+}
+
+@keyframes float-slow {
+  0%, 100% { transform: translateY(0px); }
+  50% { transform: translateY(-12px); }
+}
+
+@keyframes pulse-scale {
+  0%, 100% { transform: scale(1); }
+  50% { transform: scale(1.02); }
+}
+
+@keyframes bounce-in {
+  0% { transform: scale(0); opacity: 0; }
+  50% { transform: scale(1.1); }
+  100% { transform: scale(1); opacity: 1; }
+}
+
+@keyframes slide-up {
+  0% { transform: translateY(50px); opacity: 0; }
+  100% { transform: translateY(0); opacity: 1; }
+}
+
+@keyframes liquid-drop {
+  0% { transform: translateY(-100px) scale(0.5); opacity: 0; }
+  60% { transform: translateY(10px) scale(1.05); }
+  100% { transform: translateY(0) scale(1); opacity: 1; }
+}
+
+.animate-float {
+  animation: float 4s ease-in-out infinite;
+}
+
+.animate-float-delayed {
+  animation: float-delayed 5s ease-in-out infinite;
+  animation-delay: 1s;
+}
+
+.animate-float-slow {
+  animation: float-slow 6s ease-in-out infinite;
+  animation-delay: 2s;
+}
+
+.animate-pulse-scale {
+  animation: pulse-scale 3s ease-in-out infinite;
+}
+
+.animate-bounce-in {
+  animation: bounce-in 1s cubic-bezier(0.68, -0.6, 0.32, 1.6) forwards;
+}
+
+.animate-slide-up {
+  animation: slide-up 0.8s cubic-bezier(0.25, 1, 0.5, 1) forwards;
+}
+
+.animate-liquid-drop {
+  animation: liquid-drop 0.8s cubic-bezier(0.68, -0.6, 0.32, 1.6) forwards;
+}
+
+/* Scrollbar styling */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  @apply bg-muted;
+}
+
+::-webkit-scrollbar-thumb {
+  @apply bg-green-primary rounded;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  @apply bg-green-dark;
+}
+
+/* Mobile scrollbar */
+@media (max-width: 640px) {
+  ::-webkit-scrollbar {
+    width: 4px;
+    height: 4px;
+  }
+}
+
+/* Form input improvements for mobile */
+input, textarea, button {
+  font-size: 16px; /* Prevents zoom on iOS */
+}
+
+@media (min-width: 640px) {
+  input, textarea, button {
+    font-size: inherit;
+  }
+}
+
+/* Touch action for better mobile experience */
+.touch-pan-y {
+  touch-action: pan-y;
+}
+
+/* Prevent horizontal scroll */
+.no-horizontal-scroll {
+  overflow-x: hidden;
+}
+
+/* Better tap targets for mobile */
+@media (pointer: coarse) {
+  button,
+  a {
+    min-height: 44px;
+    min-width: 44px;
+  }
+}
