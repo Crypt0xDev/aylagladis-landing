@@ -1,9 +1,9 @@
 import type { ContactInfo, BusinessHours, Promotion } from '@/types';
 
 export const contactInfo: ContactInfo = {
-  phone: '+51 987 654 321',
+  phone: '+51 920 125 552',
   email: 'contacto@aylagladis.com',
-  whatsapp: '51987654321',
+  whatsapp: '51920125552',
   address: {
     es: 'Jr. Los Laureles 123, Tarapoto, San Martín, Perú',
     en: '123 Los Laureles Street, Tarapoto, San Martín, Peru',

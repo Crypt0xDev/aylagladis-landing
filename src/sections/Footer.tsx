@@ -6,7 +6,7 @@ const Footer = () => {
   const socialLinks = [
     { icon: Facebook, href: '#', label: 'Facebook', color: 'hover:bg-blue-600' },
     { icon: Instagram, href: '#', label: 'Instagram', color: 'hover:bg-pink-600' },
-    { icon: MessageCircle, href: 'https://wa.me/51999999999', label: 'WhatsApp', color: 'hover:bg-green-600' },
+    { icon: MessageCircle, href: 'https://wa.me/51920125552', label: 'WhatsApp', color: 'hover:bg-green-600' },
   ];
 
   const quickLinks = [
@@ -18,7 +18,7 @@ const Footer = () => {
   ];
 
   return (
-    <footer className="relative w-full bg-green-dark text-white overflow-hidden">
+    <footer className="relative w-full bg-green-dark dark:bg-green-950 text-white overflow-hidden">
       {/* Decorative top border */}
       <div className="h-1.5 sm:h-2 bg-gradient-to-r from-yellow-brand via-red-brand to-yellow-brand" />
 
