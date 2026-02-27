@@ -65,7 +65,7 @@ const Drinks = () => {
     <section
       ref={sectionRef}
       id="bebidas"
-      className="relative w-full py-12 sm:py-16 md:py-20 bg-gradient-to-b from-green-50 to-green-100 dark:from-green-950/30 dark:to-green-900/30"
+      className="relative w-full max-w-full py-12 sm:py-16 md:py-20 bg-gradient-to-b from-green-50 to-green-100 dark:from-green-950/30 dark:to-green-900/30 overflow-x-hidden"
     >
       {/* Background decoration */}
       <div className="absolute inset-0 overflow-hidden pointer-events-none">

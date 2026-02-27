@@ -22,6 +22,8 @@ export const translations = {
       title: 'Nuestra Historia',
       subtitle: 'Tradición y Sabor',
       description: 'En Ay! la Gladis, te llevamos a un viaje culinario por la selva peruana. Cada plato es preparado con amor y los ingredientes más frescos de la región.',
+      homeDelivery: 'No tenemos local físico, trabajamos desde nuestro hogar y llevamos la comida directamente a tu puerta. Todo es por encargo, con el toque casero que solo una familia puede darle.',
+      motto: 'El sabor de la selva, hecho con amor de familia',
       features: [
         {
           title: 'Ingredientes Frescos',
@@ -89,6 +91,14 @@ export const translations = {
       },
       whatsapp: 'Escríbenos por WhatsApp',
       call: 'Llámanos',
+      schedule: 'Horario de Pedidos',
+      orderTime: 'Lun - Sáb: 8:00 AM - 6:00 PM',
+      orderTimeSunday: 'Dom: 9:00 AM - 3:00 PM',
+      phoneTitle: 'WhatsApp',
+      phoneNumber: '+51 920 125 552',
+      onlyAdvance: 'Solo pedidos por encargo',
+      fastResponse: '⚡ Respuesta rápida garantizada',
+      deliveryNote: '🛵 Delivery disponible en Tarapoto y alrededores. Consulta el costo de envío según tu zona.',
     },
     footer: {
       description: 'Sabores auténticos de la selva peruana',
@@ -133,6 +143,8 @@ export const translations = {
       title: 'Our Story',
       subtitle: 'Tradition and Flavor',
       description: 'At Ay! la Gladis, we take you on a culinary journey through the Peruvian jungle. Each dish is prepared with love and the freshest ingredients from the region.',
+      homeDelivery: 'We don\'t have a physical location, we work from our home and deliver the food directly to your door. Everything is made to order, with the homemade touch that only a family can give.',
+      motto: 'The taste of the jungle, made with family love',
       features: [
         {
           title: 'Fresh Ingredients',
@@ -200,6 +212,14 @@ export const translations = {
       },
       whatsapp: 'Write to us on WhatsApp',
       call: 'Call Us',
+      schedule: 'Order Hours',
+      orderTime: 'Mon - Sat: 8:00 AM - 6:00 PM',
+      orderTimeSunday: 'Sun: 9:00 AM - 3:00 PM',
+      phoneTitle: 'WhatsApp',
+      phoneNumber: '+51 920 125 552',
+      onlyAdvance: 'Advance orders only',
+      fastResponse: '⚡ Fast response guaranteed',
+      deliveryNote: '🛵 Delivery available in Tarapoto and surroundings. Check the shipping cost according to your area.',
     },
     footer: {
       description: 'Authentic flavors from the Peruvian jungle',

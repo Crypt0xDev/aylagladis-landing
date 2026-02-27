@@ -67,7 +67,7 @@ const Promotions = () => {
     <section
       ref={sectionRef}
       id="promociones"
-      className="py-16 sm:py-20 lg:py-24 bg-gradient-to-b from-yellow-50 to-orange-50 dark:from-yellow-950/20 dark:to-orange-950/20"
+      className="py-16 sm:py-20 lg:py-24 bg-gradient-to-b from-yellow-50 to-orange-50 dark:from-yellow-950/20 dark:to-orange-950/20 w-full max-w-full overflow-x-hidden"
     >
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div ref={headingRef} className="text-center mb-12 sm:mb-16">

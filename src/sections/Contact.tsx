@@ -2,10 +2,12 @@ import { useEffect, useRef } from 'react';
 import { gsap } from 'gsap';
 import { ScrollTrigger } from 'gsap/ScrollTrigger';
 import { Phone, Clock, MessageCircle } from 'lucide-react';
+import { useLanguage } from '@/contexts';
 
 gsap.registerPlugin(ScrollTrigger);
 
 const Contact = () => {
+  const { t } = useLanguage();
   const sectionRef = useRef<HTMLDivElement>(null);
   const headingRef = useRef<HTMLDivElement>(null);
   const infoRef = useRef<HTMLDivElement>(null);
@@ -70,17 +72,17 @@ const Contact = () => {
   const contactInfo = [
     {
       icon: Clock,
-      title: 'Horario de Pedidos',
-      content: 'Lun - Sáb: 8:00 AM - 6:00 PM',
-      subtext: 'Dom: 9:00 AM - 3:00 PM',
+      title: t('contact.schedule'),
+      content: t('contact.orderTime'),
+      subtext: t('contact.orderTimeSunday'),
       color: 'text-blue-500',
       bgColor: 'bg-blue-50 dark:bg-blue-900/30',
     },
     {
       icon: Phone,
-      title: 'WhatsApp',
-      content: '+51 920 125 552',
-      subtext: 'Solo pedidos por encargo',
+      title: t('contact.phoneTitle'),
+      content: t('contact.phoneNumber'),
+      subtext: t('contact.onlyAdvance'),
       color: 'text-green-primary',
       bgColor: 'bg-green-50 dark:bg-green-900/30',
     },
@@ -90,7 +92,7 @@ const Contact = () => {
     <section
       ref={sectionRef}
       id="contacto"
-      className="relative w-full py-12 sm:py-16 md:py-20 bg-background"
+      className="relative w-full max-w-full py-12 sm:py-16 md:py-20 bg-background overflow-x-hidden"
     >
       {/* Background decoration */}
       <div className="absolute top-0 right-0 w-48 sm:w-72 md:w-96 h-48 sm:h-72 md:h-96 bg-primary/20 dark:bg-primary/10 rounded-full opacity-30 translate-x-1/2 -translate-y-1/2" />
@@ -100,12 +102,11 @@ const Contact = () => {
         {/* Heading */}
         <div ref={headingRef} className="text-center mb-8 sm:mb-12 opacity-0">
           <h2 className="font-display text-3xl sm:text-4xl md:text-5xl lg:text-6xl text-green-dark dark:text-green-300 mb-3 sm:mb-4">
-            ¡Haz tu Pedido!
+            {t('contact.title')}
           </h2>
           <div className="w-20 sm:w-24 md:w-32 h-1 bg-red-brand mx-auto rounded-full mb-3 sm:mb-4" />
           <p className="text-sm sm:text-base md:text-lg text-muted-foreground max-w-2xl mx-auto px-2">
-            Somos un negocio familiar, todo es por encargo. 
-            Escríbenos por WhatsApp y te atenderemos con gusto.
+            {t('contact.description')}
           </p>
         </div>
 
@@ -119,11 +120,10 @@ const Contact = () => {
               <MessageCircle className="w-8 h-8 sm:w-10 sm:h-10" />
             </div>
             <h3 className="font-display text-2xl sm:text-3xl md:text-4xl mb-2 sm:mb-3">
-              ¡Escríbenos!
+              {t('contact.whatsapp')}
             </h3>
             <p className="text-sm sm:text-base md:text-lg text-green-100 dark:text-green-200 mb-4 sm:mb-6">
-              Todos los pedidos son por WhatsApp. <br className="hidden sm:block" />
-              Te respondemos lo más pronto posible.
+              {t('contact.description')}
             </p>
             <a
               href="https://wa.me/51920125552?text=Hola%20Ay!%20la%20Gladis,%20quiero%20hacer%20un%20pedido"
@@ -132,10 +132,10 @@ const Contact = () => {
               className="inline-flex items-center gap-2 sm:gap-3 px-6 sm:px-8 py-3 sm:py-4 bg-white text-green-600 dark:text-green-700 rounded-full font-display text-base sm:text-lg md:text-xl hover:bg-green-50 transition-colors duration-300 shadow-lg"
             >
               <MessageCircle className="w-5 h-5 sm:w-6 sm:h-6" />
-              Pedir por WhatsApp
+              {t('contact.whatsapp')}
             </a>
             <p className="mt-4 sm:mt-6 text-xs sm:text-sm text-green-100 dark:text-green-200">
-              ⚡ Respuesta rápida garantizada
+              {t('contact.fastResponse')}
             </p>
           </div>
 
@@ -162,8 +162,7 @@ const Contact = () => {
             {/* Delivery note */}
             <div className="bg-yellow-50 dark:bg-yellow-900/20 border-2 border-yellow-200 dark:border-yellow-800 rounded-xl sm:rounded-2xl p-4 sm:p-6">
               <p className="text-sm sm:text-base text-yellow-800 dark:text-yellow-200 text-center">
-                <span className="font-semibold">🛵 Delivery disponible</span> en Tarapoto y alrededores. 
-                Consulta el costo de envío según tu zona.
+                {t('contact.deliveryNote')}
               </p>
             </div>
           </div>

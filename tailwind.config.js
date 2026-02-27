@@ -5,12 +5,15 @@ module.exports = {
   theme: {
     extend: {
       screens: {
-        'xs': '480px',
-        'sm': '640px',
-        'md': '768px',
-        'lg': '1024px',
-        'xl': '1280px',
-        '2xl': '1536px',
+        'xs': '375px',          // Móviles pequeños
+        'sm': '640px',          // Móviles grandes / Tablets pequeñas
+        'md': '768px',          // Tablets
+        'lg': '1024px',         // Laptops
+        'xl': '1280px',         // Desktops
+        '2xl': '1536px',        // Monitores grandes
+        '3xl': '1920px',        // Full HD / TV pequeñas
+        '4xl': '2560px',        // 2K / TV medianas
+        '5xl': '3840px',        // 4K / TV grandes
       },
       fontFamily: {
         display: ['Chelsea Market', 'cursive'],
@@ -89,7 +92,14 @@ module.exports = {
       spacing: {
         '18': '4.5rem',
         '22': '5.5rem',
+        '26': '6.5rem',
         '30': '7.5rem',
+        '34': '8.5rem',
+        '38': '9.5rem',
+        '42': '10.5rem',
+        '46': '11.5rem',
+        '50': '12.5rem',
+        '58': '14.5rem',
       },
       fontSize: {
         'xxs': '0.625rem',

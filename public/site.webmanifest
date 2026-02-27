@@ -1,0 +1,58 @@
+{
+  "name": "Antojitos Ay! la Gladis",
+  "short_name": "Ay! la Gladis",
+  "description": "Comida tradicional de la selva peruana en Tarapoto. Juane, tacacho, patarashca y más.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#2E7D32",
+  "theme_color": "#2E7D32",
+  "orientation": "portrait-primary",
+  "scope": "/",
+  "lang": "es-PE",
+  "dir": "ltr",
+  "categories": ["food", "restaurant"],
+  "icons": [
+    {
+      "src": "/android-chrome-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/android-chrome-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ],
+  "screenshots": [
+    {
+      "src": "/screenshot-mobile.png",
+      "sizes": "390x844",
+      "type": "image/png",
+      "form_factor": "narrow"
+    },
+    {
+      "src": "/screenshot-desktop.png",
+      "sizes": "1920x1080",
+      "type": "image/png",
+      "form_factor": "wide"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Ver Menú",
+      "short_name": "Menú",
+      "description": "Ver el menú completo",
+      "url": "/#menu",
+      "icons": [{ "src": "/icons/menu-icon.png", "sizes": "96x96" }]
+    },
+    {
+      "name": "Contactar",
+      "short_name": "Contacto",
+      "description": "Contáctanos por WhatsApp",
+      "url": "/#contacto",
+      "icons": [{ "src": "/icons/contact-icon.png", "sizes": "96x96" }]
+    }
+  ]
+}

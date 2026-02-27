@@ -74,7 +74,7 @@ const Location = () => {
     <section
       ref={sectionRef}
       id="ubicacion"
-      className="py-16 sm:py-20 lg:py-24 bg-muted/30"
+      className="py-16 sm:py-20 lg:py-24 bg-muted/30 w-full max-w-full overflow-x-hidden"
     >
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div ref={headingRef} className="text-center mb-12 sm:mb-16">

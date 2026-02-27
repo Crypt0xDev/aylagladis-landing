@@ -2,10 +2,12 @@ import { useEffect, useRef } from 'react';
 import { gsap } from 'gsap';
 import { ScrollTrigger } from 'gsap/ScrollTrigger';
 import { Heart, Leaf, Users } from 'lucide-react';
+import { useLanguage } from '@/contexts';
 
 gsap.registerPlugin(ScrollTrigger);
 
 const About = () => {
+  const { t } = useLanguage();
   const sectionRef = useRef<HTMLDivElement>(null);
   const imageRef = useRef<HTMLDivElement>(null);
   const contentRef = useRef<HTMLDivElement>(null);
@@ -87,18 +89,18 @@ const About = () => {
   const features = [
     {
       icon: Heart,
-      title: 'Hecho en Casa',
-      description: 'Recetas familiares de generaciones',
+      titleKey: 'about.features.0.title',
+      descriptionKey: 'about.features.0.description',
     },
     {
       icon: Leaf,
-      title: 'Productos Locales',
-      description: 'Ingredientes frescos de Tarapoto',
+      titleKey: 'about.features.1.title',
+      descriptionKey: 'about.features.1.description',
     },
     {
       icon: Users,
-      title: 'Atención Personal',
-      description: 'Solo pedidos por WhatsApp',
+      titleKey: 'about.features.2.title',
+      descriptionKey: 'about.features.2.description',
     },
   ];
 
@@ -106,7 +108,7 @@ const About = () => {
     <section
       ref={sectionRef}
       id="nosotros"
-      className="relative w-full py-12 sm:py-16 md:py-20 bg-muted/50"
+      className="relative w-full max-w-full py-12 sm:py-16 md:py-20 bg-muted/50 overflow-x-hidden"
     >
       <div className="max-w-7xl mx-auto px-3 sm:px-4 lg:px-8">
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 sm:gap-10 lg:gap-12 items-center">
@@ -134,7 +136,7 @@ const About = () => {
               ref={headingRef}
               className="font-display text-3xl sm:text-4xl md:text-5xl text-green-dark opacity-0 text-center lg:text-left"
             >
-              Nuestra Historia
+              {t('about.title')}
             </h2>
 
             <div className="w-20 sm:w-24 h-1 bg-red-brand rounded-full mx-auto lg:mx-0" />
@@ -143,18 +145,15 @@ const About = () => {
               ref={textRef}
               className="text-base sm:text-lg text-foreground leading-relaxed opacity-0 text-center lg:text-left"
             >
-              Somos una <span className="font-semibold text-primary">familia tarapotina</span> que 
-              desde hace años comparte el auténtico sabor de la selva peruana. En nuestra cocina 
-              preparamos cada plato con los ingredientes que la tierra de Tarapoto nos regala.
+              {t('about.description')}
             </p>
 
             <p className="text-base sm:text-lg text-foreground leading-relaxed text-center lg:text-left">
-              No tenemos local físico, trabajamos desde nuestro hogar y llevamos la comida directamente 
-              a tu puerta. Todo es por encargo, con el toque casero que solo una familia puede darle.
+              {t('about.homeDelivery')}
             </p>
 
             <p className="text-lg sm:text-xl font-display text-primary italic text-center lg:text-left">
-              "El sabor de la selva, hecho con amor de familia"
+              "{t('about.motto')}"
             </p>
 
             {/* Features */}
@@ -166,9 +165,9 @@ const About = () => {
                 >
                   <feature.icon className="w-8 h-8 sm:w-10 sm:h-10 text-red-brand mb-2 sm:mb-3" />
                   <h3 className="font-display text-base sm:text-lg text-green-dark dark:text-green-300 mb-1">
-                    {feature.title}
+                    {t(feature.titleKey)}
                   </h3>
-                  <p className="text-xs sm:text-sm text-muted-foreground">{feature.description}</p>
+                  <p className="text-xs sm:text-sm text-muted-foreground">{t(feature.descriptionKey)}</p>
                 </div>
               ))}
             </div>

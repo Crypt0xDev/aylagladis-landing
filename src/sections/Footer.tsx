@@ -1,6 +1,8 @@
 import { Facebook, Instagram, MessageCircle, Heart, MapPin } from 'lucide-react';
+import { useLanguage } from '@/contexts';
 
 const Footer = () => {
+  const { t } = useLanguage();
   const currentYear = new Date().getFullYear();
 
   const socialLinks = [
@@ -10,11 +12,11 @@ const Footer = () => {
   ];
 
   const quickLinks = [
-    { label: 'Inicio', href: '#' },
-    { label: 'Nosotros', href: '#nosotros' },
-    { label: 'Platos', href: '#menu' },
-    { label: 'Bebidas', href: '#bebidas' },
-    { label: 'Pedidos', href: '#contacto' },
+    { label: t('nav.home'), href: '#' },
+    { label: t('nav.about'), href: '#nosotros' },
+    { label: t('nav.menu'), href: '#menu' },
+    { label: t('nav.drinks'), href: '#bebidas' },
+    { label: t('nav.contact'), href: '#contacto' },
   ];
 
   return (
@@ -22,7 +24,7 @@ const Footer = () => {
       {/* Decorative top border */}
       <div className="h-1.5 sm:h-2 bg-gradient-to-r from-yellow-brand via-red-brand to-yellow-brand" />
 
-      <div className="max-w-7xl mx-auto px-3 sm:px-4 lg:px-8 py-8 sm:py-10 md:py-12">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 sm:py-10 md:py-12">
         <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-6 sm:gap-8 md:gap-10">
           {/* Brand */}
           <div className="text-center sm:text-left">
@@ -33,14 +35,13 @@ const Footer = () => {
               <span>Tarapoto, San Martín, Perú</span>
             </div>
             <p className="text-green-100 text-xs sm:text-sm leading-relaxed">
-              Comida selvática hecha en casa. Negocio familiar tarapotino 
-              con el auténtico sabor de la Amazonía peruana.
+              {t('footer.description')}
             </p>
           </div>
 
           {/* Quick Links */}
           <div className="text-center">
-            <h4 className="font-display text-lg sm:text-xl mb-3 sm:mb-4">Enlaces Rápidos</h4>
+            <h4 className="font-display text-lg sm:text-xl mb-3 sm:mb-4">{t('footer.quickLinks')}</h4>
             <nav className="flex flex-wrap justify-center gap-2 sm:gap-3">
               {quickLinks.map((link, index) => (
                 <a
@@ -56,7 +57,7 @@ const Footer = () => {
 
           {/* Social */}
           <div className="text-center sm:text-right">
-            <h4 className="font-display text-lg sm:text-xl mb-3 sm:mb-4">Síguenos</h4>
+            <h4 className="font-display text-lg sm:text-xl mb-3 sm:mb-4">{t('footer.followUs')}</h4>
             <div className="flex justify-center sm:justify-end gap-2 sm:gap-3">
               {socialLinks.map((social, index) => (
                 <a
@@ -83,10 +84,10 @@ const Footer = () => {
         {/* Bottom */}
         <div className="flex flex-col sm:flex-row items-center justify-between gap-3 sm:gap-4">
           <p className="text-green-100 text-xs sm:text-sm text-center sm:text-left">
-            © {currentYear} Antojitos Ay! la Gladis. Todos los derechos reservados.
+            © {currentYear} Antojitos Ay! la Gladis. {t('footer.rights')}.
           </p>
           <p className="text-green-100 text-xs sm:text-sm flex items-center gap-1">
-            Hecho con <Heart className="w-3 h-3 sm:w-4 sm:h-4 text-red-brand fill-red-brand" /> en Tarapoto
+            {t('footer.madeWith')} <Heart className="w-3 h-3 sm:w-4 sm:h-4 text-red-brand fill-red-brand" /> {t('footer.by')} Tarapoto
           </p>
         </div>
       </div>
