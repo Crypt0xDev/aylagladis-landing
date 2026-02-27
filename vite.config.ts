@@ -37,19 +37,21 @@ export default defineConfig({
     rollupOptions: {
       output: {
         // Manual chunk splitting for better caching
-        manualChunks: {
-          "react-vendor": ["react", "react-dom"],
-          "gsap-vendor": ["gsap", "@gsap/react"],
-          "radix-ui": [
-            "@radix-ui/react-accordion",
-            "@radix-ui/react-dialog",
-            "@radix-ui/react-dropdown-menu",
-            "@radix-ui/react-popover",
-            "@radix-ui/react-select",
-            "@radix-ui/react-tabs",
-            "@radix-ui/react-toast",
-          ],
-          icons: ["lucide-react"],
+        manualChunks: (id) => {
+          if (id.includes("node_modules")) {
+            if (id.includes("react") || id.includes("react-dom")) {
+              return "react-vendor";
+            }
+            if (id.includes("gsap") || id.includes("@gsap")) {
+              return "gsap-vendor";
+            }
+            if (id.includes("@radix-ui")) {
+              return "radix-ui";
+            }
+            if (id.includes("lucide-react")) {
+              return "icons";
+            }
+          }
         },
         // Optimize chunk names
         chunkFileNames: "assets/js/[name]-[hash].js",
