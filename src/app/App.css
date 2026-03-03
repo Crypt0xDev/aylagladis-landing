@@ -1,0 +1,289 @@
+/* App-specific styles - Optimized */
+
+/* Viewport height fixes para móviles */
+.min-h-screen-safe {
+  min-height: 100vh;
+  min-height: -webkit-fill-available;
+}
+
+/* Prevenir scroll horizontal en todo el sitio */
+html, body {
+  max-width: 100vw;
+  overflow-x: hidden;
+}
+
+body {
+  position: relative;
+}
+
+main, section, div {
+  max-width: 100%;
+}
+
+/* Asegurar que las imágenes flotantes sean visibles en móvil */
+@media (max-width: 639px) {
+  /* Hero images optimization for mobile */
+  section {
+    max-width: 100vw;
+    overflow-x: hidden;
+  }
+  
+  /* Asegurar espacio para el texto central */
+  section h1,
+  section h2 {
+    padding-left: 0.5rem;
+    padding-right: 0.5rem;
+    word-wrap: break-word;
+    overflow-wrap: break-word;
+  }
+  
+  /* Optimizar imágenes en móvil */
+  img {
+    max-width: 100%;
+    height: auto;
+  }
+}
+
+/* Custom selection color */
+::selection {
+  background-color: #2E7D32;
+  color: white;
+}
+
+/* Focus styles for accessibility */
+*:focus-visible {
+  outline: 2px solid #2E7D32;
+  outline-offset: 2px;
+}
+
+/* Prevent text selection on interactive elements */
+button,
+a {
+  -webkit-user-select: none;
+  user-select: none;
+}
+
+/* Smooth transitions for interactive elements */
+button,
+a,
+input,
+textarea {
+  transition: all 0.3s ease;
+}
+
+/* Móviles extra pequeños (< 375px) */
+@media (max-width: 374px) {
+  html {
+    font-size: 13px;
+  }
+  body {
+    padding: 0;
+  }
+  .container {
+    padding-left: 0.75rem;
+    padding-right: 0.75rem;
+  }
+}
+
+/* Móviles pequeños (375px - 639px) */
+@media (min-width: 375px) and (max-width: 639px) {
+  html {
+    font-size: 14px;
+  }
+  .container {
+    padding-left: 1rem;
+    padding-right: 1rem;
+  }
+}
+
+/* Móviles grandes / Tablets pequeñas (640px - 767px) */
+@media (min-width: 640px) and (max-width: 767px) {
+  html {
+    font-size: 14.5px;
+  }
+  .container {
+    max-width: 640px;
+  }
+}
+
+/* Tablets (768px - 1023px) */
+@media (min-width: 768px) and (max-width: 1023px) {
+  html {
+    font-size: 15px;
+  }
+  .container {
+    max-width: 768px;
+  }
+}
+
+/* Laptops (1024px - 1279px) */
+@media (min-width: 1024px) and (max-width: 1279px) {
+  html {
+    font-size: 16px;
+  }
+  .container {
+    max-width: 1024px;
+  }
+}
+
+/* Desktops (1280px - 1535px) */
+@media (min-width: 1280px) and (max-width: 1535px) {
+  html {
+    font-size: 16px;
+  }
+  .container {
+    max-width: 1280px;
+  }
+}
+
+/* Monitores grandes (1536px - 1919px) */
+@media (min-width: 1536px) and (max-width: 1919px) {
+  html {
+    font-size: 17px;
+  }
+  .container {
+    max-width: 1536px;
+  }
+}
+
+/* Full HD / TV pequeñas (1920px - 2559px) */
+@media (min-width: 1920px) and (max-width: 2559px) {
+  html {
+    font-size: 18px;
+  }
+  .container {
+    max-width: 1920px;
+  }
+}
+
+/* 2K / TV medianas (2560px - 3839px) */
+@media (min-width: 2560px) and (max-width: 3839px) {
+  html {
+    font-size: 20px;
+  }
+  .container {
+    max-width: 2560px;
+  }
+}
+
+/* 4K / TV grandes (>= 3840px) */
+@media (min-width: 3840px) {
+  html {
+    font-size: 24px;
+  }
+  .container {
+    max-width: 3840px;
+  }
+}
+
+/* Touch device optimizations */
+@media (pointer: coarse) {
+  .hover\:scale-110:hover {
+    transform: none;
+  }
+  
+  .hover\:shadow-card-hover:hover {
+    box-shadow: 0 4px 20px rgba(0,0,0,0.15);
+  }
+  
+  /* Aumentar tamaño de botones táctiles */
+  button,
+  a[role="button"] {
+    min-height: 44px;
+    min-width: 44px;
+  }
+  
+  /* Desactivar efectos hover en touch */
+  .hover\:bg-accent:hover,
+  .hover\:bg-white\/20:hover {
+    background-color: transparent;
+  }
+}
+
+/* Optimización para orientación horizontal en móviles */
+@media (max-width: 767px) and (orientation: landscape) {
+  .section-padding {
+    padding-top: 2rem;
+    padding-bottom: 2rem;
+  }
+  
+  h1 {
+    font-size: 1.5rem;
+  }
+  
+  h2 {
+    font-size: 1.25rem;
+  }
+}
+
+/* Optimización para tablets en orientación vertical */
+@media (min-width: 768px) and (max-width: 1023px) and (orientation: portrait) {
+  .container {
+    padding-left: 2rem;
+    padding-right: 2rem;
+  }
+  
+  .grid-responsive {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* Optimización para tablets en orientación horizontal */
+@media (min-width: 768px) and (max-width: 1023px) and (orientation: landscape) {
+  .grid-responsive {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+/* Optimización para pantallas ultra anchas */
+@media (min-aspect-ratio: 21/9) {
+  .container {
+    max-width: 90vw;
+  }
+  
+  .section-padding {
+    padding-left: 5vw;
+    padding-right: 5vw;
+  }
+}
+
+/* Reduced motion preferences */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+  
+  html {
+    scroll-behavior: auto;
+  }
+}
+
+/* Line clamp utilities - Used in Menu and Drinks sections */
+.line-clamp-2 {
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.line-clamp-3 {
+  display: -webkit-box;
+  -webkit-line-clamp: 3;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+/* Custom breakpoint for extra small devices */
+@media (min-width: 480px) {
+  .xs\:block {
+    display: block;
+  }
+  
+  .xs\:hidden {
+    display: none;
+  }
+}

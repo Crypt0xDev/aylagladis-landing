@@ -8,6 +8,7 @@
 [![React](https://img.shields.io/badge/React-19.2-61dafb.svg)](https://react.dev)
 [![TypeScript](https://img.shields.io/badge/TypeScript-5.x-3178c6.svg)](https://www.typescriptlang.org)
 [![Vite](https://img.shields.io/badge/Vite-7.2-646cff.svg)](https://vitejs.dev)
+[![Tests](https://img.shields.io/badge/tests-7%20passing-success.svg)](docs/TESTING.md)
 [![License](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 
 [![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https://github.com/Crypt0xDev/aylagladis-landing)
@@ -48,7 +49,23 @@ npm run dev
 
 # Build
 npm run build
+
+# Testing
+npm run test          # Watch mode
+npm run test:run      # Single run
+npm run test:coverage # Con cobertura
 ```
+
+## Testing
+
+Suite completa con **Vitest** + **Testing Library**:
+
+- ✅ 7 tests implementados (100% passing)
+- ✅ Configuración lista (jsdom, coverage)
+- ✅ Ejemplos: componentes UI + custom hooks
+- ✅ Mocks: localStorage, matchMedia
+
+Ver [docs/TESTING.md](docs/TESTING.md) para guía completa.
 
 ## Configuración
 
@@ -73,17 +90,20 @@ src/
 ## Deploy
 
 **Vercel** (recomendado)
+
 ```bash
 npm i -g vercel && vercel
 ```
 
 **Netlify**
+
 ```bash
 npm run build
 # Arrastra carpeta dist/ al dashboard
 ```
 
 **GitHub Pages**
+
 ```bash
 npm i -D gh-pages
 # Edita vite.config.ts: base: '/repo-name/'
@@ -93,6 +113,7 @@ npm run build && npx gh-pages -d dist
 ## Performance
 
 Lighthouse scores (producción):
+
 - Performance: 95-100
 - Accessibility: 95-100
 - Best Practices: 95-100
